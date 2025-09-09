@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bill Calculator</title>
+</head>
+<body>
+    <script>
+        let billInput = prompt("Enter your bill amount:");
+        if (!isNaN(billInput) && billInput !== "") {
+            let bill = parseFloat(billInput);
+            let taxedBill = bill + (bill * 0.07);
+            let tip = taxedBill * 0.15;
+            let finalTotal = taxedBill + tip;
+            alert("Your final bill total (including a 7% tax and 15% tip) is: $" + finalTotal.toFixed(2));
+        } else {
+            alert("Invalid input. Please enter a number for the bill.");
+        }
+    </script>
+</body>
+</html>
